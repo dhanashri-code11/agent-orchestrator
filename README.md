@@ -12,10 +12,10 @@ A multi-agent research assistant built with LangGraph and the Gemini API.
 ## Run it
 pip install -r requirements.txt
 Set GEMINI_API_KEY as an environment variable, then:
-python step4_research.py
+python step6_memory.py
 
 ## Roadmap
-- Reviewer agent with a feedback loop
-- Human-in-the-loop approval
-- Memory for past reports
-- Streamlit UI
+- [x] Reviewer agent with a feedback loop
+- [x] Human-in-the-loop approval
+- [x] Memory for past reports (SQLite)
+- [ ] Streamlit UI
